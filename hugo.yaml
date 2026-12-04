@@ -18,6 +18,8 @@ frontmatter:
   - :git
 
 params:
+  label:
+    icon: "images/avatar_chouette_resized.png"
   env: production
   defaultTheme: auto
   ShowShareButtons: false
@@ -31,9 +33,12 @@ params:
     imageWidth: 120 # custom size
     imageHeight: 120 # custom size
 
+  footer:
+    text: "📜 [Archives](archives/) · 🔍 [Search](search/)"
+
   homeInfoParams:
-    Title: Hi there 👋
-    Content: Welcome to my site.
+    Title: Martin Ringot
+    Content: "🎮 Your favorite narrative designer {{< line_break >}} 🎓 PhD Italo Calvino × video games {{< line_break >}} ❤️ Folk enthusiast, rock climber, nap lover"
 
   socialIcons:
     - name: "mastodon"
@@ -74,12 +79,12 @@ languages:
         buttons:
           - name: About
             url: pages/about
-          - name: Posts
-            url: posts/
-          - name: Archive
-            url: archives/
-          - name: Search
-            url: search/
+          - name: Games
+            url: games/
+#          - name: Archive
+#            url: archives/
+#          - name: Search
+#            url: search/
 
     menu:
       main:
@@ -111,12 +116,12 @@ languages:
         buttons:
           - name: "À propos"
             url: "pages/about"
-          - name: Messages
-            url: "posts/"
-          - name: Archives
-            url: "archives/"
-          - name: Chercher
-            url: "search/"
+          - name: Jeux
+            url: "games/"
+#          - name: Archives
+#            url: "archives/"
+#          - name: Chercher
+#            url: "search/"
 
     menu:
       main:

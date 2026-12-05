@@ -1,0 +1,17 @@
+<form action="https://api.staticforms.dev/submit" method="POST" class="contact-form">
+  <input type="hidden" name="apiKey" value="{{ .Site.Params.contactForm.staticFormsKey }}" />
+  <input type="hidden" name="redirectTo" value="{{ absURL "pages/thank-you/" }}" />
+
+  <br>
+  <label for="name">{{ i18n "fname" }}</label><br>
+  <input type="text" id="fname" name="fname" value=""><br>
+  <label for="email">{{ i18n "email" }}</label><br>
+  <input type="text" id="email" name="email" value=""><br>
+  <label for="message">{{ i18n "message" }}</label><br>
+  <textarea type="message" id="message" name="message" rows="5"></textarea><br><br>
+  
+  <!-- Honeypot: hidden from people, filled in by bots -->
+  <input type="text" name="honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+
+  <input type="submit" value={{ i18n "submit" }}>
+</form>

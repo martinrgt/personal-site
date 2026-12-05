@@ -32,7 +32,8 @@ params:
     imageUrl: "images/avatar_chouette_resized.png" # optional
     imageWidth: 120 # custom size
     imageHeight: 120 # custom size
-
+  contactForm:
+    staticFormsKey: sf_5a2826a0ba05b978a8f336c3
   footer:
     text: "📜 [Archives](archives/) · 🔍 [Search](search/)"
 
@@ -104,6 +105,10 @@ languages:
           name: Blog
           url: posts/
           weight: 40
+        - identifier: contact
+          name: Contact
+          url: pages/contact
+          weight: 50
 
   fr:
     label: Français
@@ -141,6 +146,10 @@ languages:
           name: Blog
           url: posts/
           weight: 40
+        - identifier: contact
+          name: Contact
+          url: pages/contact
+          weight: 50
 
 module:
   imports:

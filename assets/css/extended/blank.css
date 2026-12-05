@@ -1,0 +1,38 @@
+input[type=text], select {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+textarea[type=message], select {
+  width: 100%;
+  height: auto;
+  padding: 12px 20px;
+  margin: 8px 0;
+  vertical-align: top;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  line-break: auto;
+}
+
+input[type=submit] {
+  width: 33%;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px 20px;
+  margin: auto;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: block;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}

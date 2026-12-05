@@ -1,0 +1,11 @@
+- id: fname
+  translation: "Prénom et nom"
+
+- id: email
+  translation: "Adresse Email"
+
+- id: message
+  translation: "Votre message"
+
+- id: submit
+  translation: "Envoyer"

@@ -15,19 +15,19 @@ cascade:
     - Tales Up
     - Écriture
 ---
-### Aventure dont vous êtes les héros
+## Aventure dont vous êtes les héros
 *Tales Up* est un jeu de rôle multijoueur où les joueur·euse·s sont invité·e·s à vivre diverses aventures ensemble. Il faut imaginer ce jeu comme un livre dont vous êtes le héros, mais sur des smartphones et avec des amis.
 
 {{< youtube 9lEsylWN_BE >}}
 
-### Mon travail sur le projet
+## Mon travail sur le projet
 Mon travail sur *Tales Up* a porté sur chaque aspect de la création d'histoire, à savoir:
 
 - La conception d'une **stratégie narrative** dans laquelle je présente le monde fictionnel, les personnages et les enjeux généraux
 - La création d'un **diagramme narratif** contenant chaque choix conditionnel et chemin alternatif dépendant de l'état des personnages-joueurs
 - La communication avec les artistes et les sound designers à travers un **moodboard** de façon à ce que la musique, les sons et les images collent aux intentions de l'histoire
 
-### Jouer à *Tales Up*
+## Jouer à *Tales Up*
 [💻 Steam](https://store.steampowered.com/app/2543210/Tales_Up/) | [📱 iPhone](https://apps.apple.com/fr/app/tales-up-vos-aventures/id1533630240) | [🌐 Navigateur](https://talesup.io/)
 
-### Histoires sur lesquelles j'ai travaillé
+## Histoires sur lesquelles j'ai travaillé

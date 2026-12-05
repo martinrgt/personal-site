@@ -27,7 +27,7 @@
     {{ .Description | markdownify }}
   </div>
   {{- end }}
-  {{- if and (not (.Param "hideMeta")) (.Content) }}
+  {{- if and (not (.Param "hideMeta")) (.Content) }} {{- /* J'ai rajouté ce if pour ajouter les éléments meta sur les branch bundle (temps de lecture, langues, etc.) avec la condition qu'il y a du contenu. */ -}}
     <div class="post-meta">
       {{- partial "post_meta.html" . -}}
       {{- partial "translation_list.html" . -}}

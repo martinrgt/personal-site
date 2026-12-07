@@ -4,11 +4,11 @@
 
   <br>
   <label for="name">{{ i18n "fname" }}</label><br>
-  <input type="text" id="fname" name="fname" value=""><br>
+  <input type="text" id="fname" name="fname" value="" required><br>
   <label for="email">{{ i18n "email" }}</label><br>
-  <input type="text" id="email" name="email" value=""><br>
+  <input type="text" id="email" name="email" value="" required><br>
   <label for="message">{{ i18n "message" }}</label><br>
-  <textarea type="message" id="message" name="message" rows="5"></textarea><br><br>
+  <textarea type="message" id="message" name="message" rows="5" required></textarea><br><br>
   
   <!-- Honeypot: hidden from people, filled in by bots -->
   <input type="text" name="honeypot" style="display:none" tabindex="-1" autocomplete="off" />
